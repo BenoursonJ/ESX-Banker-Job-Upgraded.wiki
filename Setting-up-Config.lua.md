@@ -41,7 +41,7 @@ The name of each sub-array will be used by the script to identify the zone in wh
 
 ***
 
-## Config.Gangs
+## Config.AuthorizedVehicles 
 
 This array lists all the info about the vehicles that can be spawned.
 
